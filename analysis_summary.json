@@ -1,0 +1,20 @@
+{
+  "original_rows": 1020,
+  "original_columns": 5,
+  "missing_values_by_column": {
+    "area_sqft": 10,
+    "bedrooms": 10,
+    "age_years": 10,
+    "distance_city_km": 10,
+    "price_lakh": 0
+  },
+  "duplicate_rows": 20,
+  "invalid_area_rows": 5,
+  "invalid_bedroom_rows": 15,
+  "invalid_price_rows": 5,
+  "price_iqr_lower_bound": 2.049999999999997,
+  "price_iqr_upper_bound": 202.65000000000003,
+  "price_outlier_rows": 5,
+  "cleaned_rows": 1000,
+  "cleaned_missing_values_total": 0
+}
